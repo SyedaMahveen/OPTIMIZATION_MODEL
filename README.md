@@ -83,3 +83,5 @@ Generated and exported the optimal production plan into a CSV file.
 Created and saved a visual representation of the results as a bar chart.
 Prepared all necessary files and requirements for project reproducibility.
 Organized files in a structured GitHub repository for easy access and execution
+
+OUTPUT:<img width="1366" height="768" alt="Image" src="https://github.com/user-attachments/assets/fdde54f4-d5d5-4670-a653-5a63359a2895" />
